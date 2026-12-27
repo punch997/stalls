@@ -1,0 +1,8 @@
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+ <shortcut android:shortcutId="highlight" android:enabled="true" android:icon="@mipmap/icon" android:shortcutShortLabel="@string/highlight">
+  <intent android:action="local.stalls.HIGHLIGHT" android:targetPackage="local.stalls" android:targetClass="local.stalls.Main"/>
+ </shortcut>
+ <shortcut android:shortcutId="hide" android:enabled="true" android:icon="@mipmap/icon" android:shortcutShortLabel="@string/hide">
+  <intent android:action="local.stalls.HIDE" android:targetPackage="local.stalls" android:targetClass="local.stalls.Main"/>
+ </shortcut>
+</shortcuts>

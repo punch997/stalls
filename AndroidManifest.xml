@@ -1,0 +1,14 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="local.stalls" android:versionCode="6" android:versionName="1.5">
+ <uses-sdk android:minSdkVersion="33" android:targetSdkVersion="37"/>
+ <!-- Target 37 matters: apps targeting older versions get local network access automatically.
+      The only permission. No <queries>, so Android hides the phone's other apps from this one. -->
+ <uses-permission android:name="android.permission.INTERNET"/>
+ <application android:label="Stalls" android:icon="@mipmap/icon" android:theme="@style/App" android:extractNativeLibs="true" android:largeHeap="true" android:allowBackup="false" android:usesCleartextTraffic="false">
+  <meta-data android:name="android.webkit.WebView.MetricsOptOut" android:value="true"/>
+  <activity android:name=".Main" android:exported="true" android:launchMode="singleTask" android:windowSoftInputMode="adjustResize"
+   android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboard|keyboardHidden|density|fontScale">
+   <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+   <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts"/>
+  </activity>
+ </application>
+</manifest>

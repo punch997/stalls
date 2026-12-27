@@ -1,0 +1,4 @@
+<resources>
+ <string name="highlight">Highlight blocked</string>
+ <string name="hide">Hide blocked</string>
+</resources>
